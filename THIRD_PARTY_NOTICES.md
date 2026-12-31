@@ -1,6 +1,6 @@
 # Third-party notices / 第三方声明
 
-以下组件随 index.html 分发。纹流原创部分采用 MIT 许可，以下第三方组件仍按各自的许可分发。
+以下组件随 TexRill.html 分发。纹流原创部分采用 MIT 许可，以下第三方组件仍按各自的许可分发。
 
 ## Clipper / JavaScript Clipper
 
