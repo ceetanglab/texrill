@@ -1,13 +1,13 @@
 # GitHub Pages 发布步骤
 
-本包只有一个网页应用 TexRill.html（index.html 为零秒跳转入口）和相关文档。网页使用系统字体，运行所需的脚本和图片已嵌入。无需 npm、构建命令或后端。
+本包只有一个网页应用 TexRill.html 和相关文档。网页使用系统字体，运行所需的脚本和图片已嵌入。无需 npm、构建命令或后端。
 
 ## 首次上线
 
 1. 打开 [ceetanglab/texrill](https://github.com/ceetanglab/texrill)。本包已包含 MIT 许可证，创建仓库时无需再次生成 LICENSE。公开仓库的文件可以被访问和查看。
-2. 打开 TexRill-2.0-GitHub 文件夹，将其中的 TexRill.html、index.html、LICENSE 和 Markdown 文档上传到仓库根目录。确认 TexRill.html、index.html 与 README.md 同级。不要只上传 ZIP，也不要多套一层文件夹。
+2. 打开 TexRill-2.0-GitHub 文件夹，将其中的 TexRill.html、LICENSE 和 Markdown 文档上传到仓库根目录。确认 TexRill.html 与 README.md 同级。不要只上传 ZIP，也不要多套一层文件夹。
 3. 确认发布分支名称。进入 Settings → Pages，在 Build and deployment 里选择 Deploy from a branch，选择 main 或实际使用的分支，目录选择 / (root)，保存。
-4. 等待部署完成，在 Pages 设置中打开显示的站点地址。项目站点通常形如 https://ceetanglab.github.io/texrill/ 。请使用 HTTPS 测试视频导出。
+4. 等待部署完成，访问 https://ceetanglab.github.io/texrill/TexRill.html （仓库根目录没有 index.html，站点根地址会 404，请以 TexRill.html 为准）。请使用 HTTPS 测试视频导出。
 5. 打开网页，检查帮助、语言切换、图片导入、导出 PNG 和短视频。刷新后确认草稿恢复。更换域名或设备前先备份工程。
 
 ## 验证应用内 GitHub 入口

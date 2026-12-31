@@ -8,7 +8,7 @@
 
 ## 开始使用
 
-下载 [TexRill.html](TexRill.html) 的原始文件，用新版 Chrome 或 Edge 打开。无需安装插件、创建账号或启动服务器。GitHub 文件预览只显示代码，请下载文件或访问已启用的 Pages 站点。
+下载 [TexRill.html](TexRill.html) 的原始文件，用新版 Chrome 或 Edge 打开。无需安装插件、创建账号或启动服务器。GitHub 文件预览只显示代码，请下载文件或访问在线版 https://ceetanglab.github.io/texrill/TexRill.html 。
 
 1. 左侧选择三角形，设置元素大小、画布和边界。
 2. 右侧选择排列和形变，拖动画布上的控制点。也可以在「图像」中用图片明暗生成纹理。
