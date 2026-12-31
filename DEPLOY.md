@@ -4,15 +4,15 @@
 
 ## 首次上线
 
-1. 在 GitHub 新建仓库，建议命名为 texrill。本包已包含 MIT 许可证，创建仓库时无需再次生成 LICENSE。公开仓库的文件可以被访问和查看。
+1. 打开 [ceetanglab/texrill](https://github.com/ceetanglab/texrill)。本包已包含 MIT 许可证，创建仓库时无需再次生成 LICENSE。公开仓库的文件可以被访问和查看。
 2. 解压发布包，把里面的文件直接上传到仓库根目录。确认 index.html 与 README.md 同级。不要只上传 ZIP，也不要多套一层文件夹。
 3. 确认发布分支名称。进入 Settings → Pages，在 Build and deployment 里选择 Deploy from a branch，选择 main 或实际使用的分支，目录选择 / (root)，保存。
-4. 等待部署完成，在 Pages 设置中打开显示的站点地址。项目站点通常形如 https://用户名.github.io/texrill/ 。请使用 HTTPS 测试视频导出。
+4. 等待部署完成，在 Pages 设置中打开显示的站点地址。项目站点通常形如 https://ceetanglab.github.io/texrill/ 。请使用 HTTPS 测试视频导出。
 5. 打开网页，检查帮助、语言切换、图片导入、导出 PNG 和短视频。刷新后确认草稿恢复。更换域名或设备前先备份工程。
 
-## 启用应用内 GitHub 入口
+## 验证应用内 GitHub 入口
 
-拿到仓库地址后，在 index.html 搜索 const githubUrl = '';，将空引号中的内容换成完整仓库网址，例如 https://github.com/OWNER/texrill 。使用实际账号与仓库名，不填 Pages 站点地址或 .git 克隆地址。保存提交后，检查「关于纹流」中的链接。留空时显示「待开放」。
+打开「关于纹流」，点击 GitHub ↗，应在新标签页打开 [ceetanglab/texrill](https://github.com/ceetanglab/texrill)。如仓库迁移，请更新 index.html 中的 githubUrl。
 
 ## 更新与回退
 

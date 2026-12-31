@@ -4,7 +4,7 @@
 
 [造型食堂](https://www.ceetang.com/) 出品 · 中文 / English · 支持离线使用
 
-[使用说明 / User guide](使用说明.md) · [授权条款](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · [设计参考](REFERENCES.md) · [部署指南](DEPLOY.md)
+[GitHub 仓库](https://github.com/ceetanglab/texrill) · [使用说明 / User guide](使用说明.md) · [授权条款](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md) · [设计参考](REFERENCES.md) · [部署指南](DEPLOY.md)
 
 ## 开始使用
 
